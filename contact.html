@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Contact ROCK6 Global Research and Development Group — Submit your startup or business proposal for investment consideration.">
+<meta name="keywords" content="ROCK6 contact, submit proposal, startup investment contact, business proposal form, investment inquiry">
+<meta name="robots" content="index,follow">
+<title>Contact & Submit Proposal | ROCK6 Global Research & Development Group</title>
+<link rel="icon" href="logo1.jpeg" type="image/jpeg">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo1.jpeg" alt="ROCK6 Global"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span class="nav-logo-svg" style="display:none;align-items:center;gap:6px;font-family:'Cinzel',serif;font-weight:700;font-size:1rem;color:var(--teal-dark)">
+      <svg width="32" height="32" viewBox="0 0 40 40"><rect width="40" height="40" rx="6" fill="#00a98f"/><text x="5" y="28" font-family="serif" font-weight="900" font-size="18" fill="#fff">R6</text></svg>
+      ROCK6
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile">
+  <a href="index.html">Home</a>
+  <a href="industries.html">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero bg-contact">
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+    <p class="section-label">Get In Touch</p>
+    <h1 class="section-title">Let's Start a <span>Conversation</span></h1>
+    <p class="section-subtitle">
+      Ready to take your business to the next level? Submit your proposal and our investment team will review it within 48 hours.
+    </p>
+  </div>
+</section>
+
+<!-- INFO CARDS -->
+<section class="section-contact-info">
+  <div class="container">
+    <div class="contact-cards-row">
+      <div class="contact-info-card reveal d1">
+        <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+        <h4>Email Us</h4>
+        <p>For proposals &amp; inquiries</p>
+        <!-- href="mailto:..." opens mail client on click -->
+        <a href="mailto:invest@rock6global.com" class="ci-link">invest@rock6global.com</a>
+      </div>
+      <div class="contact-info-card reveal d2">
+        <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+        <h4>Call Us</h4>
+        <p>Mon–Fri, 9am–6pm</p>
+        <!-- href="tel:..." opens dial pad on mobile -->
+        <a href="tel:+1234567890" class="ci-link">+1 (234) 567-890</a>
+      </div>
+      <div class="contact-info-card reveal d3">
+        <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <h4>Visit Us</h4>
+        <p>Global Headquarters</p>
+        <span class="ci-link">Business District, Global</span>
+      </div>
+      <div class="contact-info-card reveal d4">
+        <div class="ci-icon"><i class="fa-solid fa-clock"></i></div>
+        <h4>Response Time</h4>
+        <p>We respond fast</p>
+        <span class="ci-link">Within 48 Hours</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTACT -->
+<section class="section-contact-main">
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="contact-main-grid">
+
+      <!-- FORM COLUMN -->
+      <div class="reveal-left">
+        <div class="contact-form-wrap">
+          <div class="form-header">
+            <p class="section-label">Submit Your Proposal</p>
+            <h2 class="section-title">Tell Us About Your <span>Business</span></h2>
+            <p style="color:var(--text-secondary);font-size:.9rem;line-height:1.7">
+              Fill in the details below. Our investment team will review your proposal and reach out within 48 hours.
+            </p>
+          </div>
+
+          <form class="proposal-form" id="proposalForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" name="full_name" placeholder="Your full name" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Company Name <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-building"></i>
+                  <input type="text" name="company" placeholder="Your company name" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email Address <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-envelope"></i>
+                  <input type="email" name="email" placeholder="you@company.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Phone Number <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-phone"></i>
+                  <input type="tel" name="phone" placeholder="+1 (234) 567-890" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Gender</label>
+                <div class="input-wrap input-select">
+                  <i class="fa-solid fa-venus-mars"></i>
+                  <select name="gender">
+                    <option value="" disabled selected>Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Non-binary</option>
+                    <option>Prefer not to say</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down select-arrow"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Industry <span class="req">*</span></label>
+                <div class="input-wrap input-select">
+                  <i class="fa-solid fa-industry"></i>
+                  <select name="industry" required>
+                    <option value="" disabled selected>Select your industry</option>
+                    <option>Technology &amp; Artificial Intelligence</option>
+                    <option>Healthcare &amp; Medical Technology</option>
+                    <option>Financial Technology (FinTech)</option>
+                    <option>Clean Energy &amp; Sustainability</option>
+                    <option>Logistics &amp; Supply Chain</option>
+                    <option>Agricultural Technology</option>
+                    <option>Real Estate &amp; PropTech</option>
+                    <option>Robotics &amp; Automation</option>
+                    <option>Education Technology (EdTech)</option>
+                    <option>E-Commerce &amp; Retail Tech</option>
+                    <option>Smart Cities &amp; Urban Tech</option>
+                    <option>Sports, Fitness &amp; Wellness</option>
+                    <option>Media &amp; Entertainment Tech</option>
+                    <option>Travel &amp; Tourism Technology</option>
+                    <option>Advanced Manufacturing</option>
+                    <option>Other</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down select-arrow"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Investment Required <span class="req">*</span></label>
+                <div class="input-wrap input-select">
+                  <i class="fa-solid fa-dollar-sign"></i>
+                  <select name="investment" required>
+                    <option value="" disabled selected>Select amount range</option>
+                    <option>Under $50,000</option>
+                    <option>$50,000 – $250,000</option>
+                    <option>$250,000 – $500,000</option>
+                    <option>$500,000 – $1 Million</option>
+                    <option>$1 Million – $5 Million</option>
+                    <option>$5 Million – $20 Million</option>
+                    <option>$20 Million+</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down select-arrow"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Business Description <span class="req">*</span></label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fa-solid fa-align-left"></i>
+                <textarea name="description" rows="5" placeholder="Describe your business, product/service, target market, and what makes you unique..." required></textarea>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Upload Pitch Deck <span class="file-hint">(PDF, PPTX, DOC — Max 10MB)</span></label>
+              <div class="file-upload-area" id="fileUpload">
+                <input type="file" id="pitchDeck" accept=".pdf,.pptx,.doc,.docx" style="display:none">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <p>Drop your pitch deck here or <span class="click-browse">click to browse</span></p>
+                <span class="file-size-note">Supported: PDF, PPTX, DOC · Max 10MB</span>
+                <div class="file-name-display" id="fileName"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Additional Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fa-solid fa-message"></i>
+                <textarea name="message" rows="4" placeholder="Any other information you'd like to share with our investment team..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" required>
+                <span class="checkmark"></span>
+                I agree that ROCK6 Global may contact me regarding my submission and I accept the <a href="#">Privacy Policy</a>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span class="btn-text">Contact</span>
+              <span class="btn-loading" style="display:none"><i class="fa-solid fa-circle-notch fa-spin"></i> Sending...</span>
+            </button>
+
+            <p class="form-secure"><i class="fa-solid fa-lock"></i> Your information is secure and will never be shared with third parties.</p>
+          </form>
+
+          <!-- Success State -->
+          <div class="form-success" id="formSuccess" style="display:none">
+            <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+            <h3>Proposal Submitted!</h3>
+            <p>Thank you for your submission. Our investment team will review your proposal and get back to you within <strong>48 hours</strong>.</p>
+            <a href="index.html" class="btn btn-primary" style="margin-top:22px">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDE COLUMN -->
+      <div class="contact-side-col reveal-right">
+        <div class="contact-side-inner">
+
+          <div class="side-section">
+            <h3>What Happens Next?</h3>
+            <div class="process-steps">
+              <div class="process-step">
+                <div class="step-num">01</div>
+                <div><strong>Contact</strong><p>Fill in your details and upload your pitch deck.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">02</div>
+                <div><strong>Initial Review</strong><p>Our team reviews your submission within 48 hours.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">03</div>
+                <div><strong>First Meeting</strong><p>We schedule an introductory call to learn more about your vision.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">04</div>
+                <div><strong>Due Diligence</strong><p>In-depth analysis of your business, market, and financials.</p></div>
+              </div>
+              <div class="process-step">
+                <div class="step-num">05</div>
+                <div><strong>Investment Decision</strong><p>We present a term sheet and move forward together.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-contact-box">
+            <h3>Direct Contact</h3>
+            <!-- Email — opens mail client -->
+            <a href="mailto:invest@rock6global.com" class="direct-link">
+              <div class="dc-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div><strong>Email Us</strong><span>invest@rock6global.com</span></div>
+              <i class="fa-solid fa-arrow-up-right-from-square dc-arr"></i>
+            </a>
+            <!-- Phone — opens dial pad on mobile -->
+            <a href="tel:+1234567890" class="direct-link">
+              <div class="dc-icon"><i class="fa-solid fa-phone"></i></div>
+              <div><strong>Call Us</strong><span>+1 (234) 567-890</span></div>
+              <i class="fa-solid fa-arrow-up-right-from-square dc-arr"></i>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/1234567890" class="direct-link" target="_blank" rel="noopener">
+              <div class="dc-icon dc-icon-wa"><i class="fa-brands fa-whatsapp"></i></div>
+              <div><strong>WhatsApp</strong><span>Chat directly with our team</span></div>
+              <i class="fa-solid fa-arrow-up-right-from-square dc-arr"></i>
+            </a>
+          </div>
+
+          <div class="side-social">
+            <h3>Follow Us</h3>
+            <div class="social-row">
+              <a href="#" class="social-link" style="border-color:var(--border-gray);color:var(--text-secondary)"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" class="social-link" style="border-color:var(--border-gray);color:var(--text-secondary)"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" class="social-link" style="border-color:var(--border-gray);color:var(--text-secondary)"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="social-link" style="border-color:var(--border-gray);color:var(--text-secondary)"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo1.jpeg" alt="ROCK6 Global" onerror="this.style.display='none'">
+        <p>ROCK6 Global Research and Development Group — empowering startups and businesses with strategic investment and global connections.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industries.html">Technology &amp; AI</a></li>
+          <li><a href="industries.html">Healthcare</a></li>
+          <li><a href="industries.html">FinTech</a></li>
+          <li><a href="industries.html">Clean Energy</a></li>
+          <li><a href="industries.html">View All →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="fci"><i class="fa-solid fa-envelope"></i><a href="mailto:invest@rock6global.com">invest@rock6global.com</a></div>
+        <div class="fci"><i class="fa-solid fa-phone"></i><a href="tel:+1234567890">+1 (234) 567-890</a></div>
+        <div class="fci"><i class="fa-solid fa-location-dot"></i><span>Global Headquarters</span></div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>&copy; 2025 ROCK6 Global Research &amp; Development Group. All rights reserved.</p>
+      <p>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        &nbsp;&middot;&nbsp;
+        <a href="privacy.html">Privacy Policy</a>
+      </p>
+    </div>
+  </div>
+</footer>
+  <!-- Scroll to top button -->
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <script src="main.js"></script>
+<script>
+// File upload drag-drop
+const fileUpload = document.getElementById('fileUpload');
+const pitchDeck  = document.getElementById('pitchDeck');
+const fileName   = document.getElementById('fileName');
+
+fileUpload.addEventListener('click', () => pitchDeck.click());
+fileUpload.addEventListener('dragover', e => { e.preventDefault(); fileUpload.classList.add('drag-over'); });
+fileUpload.addEventListener('dragleave', () => fileUpload.classList.remove('drag-over'));
+fileUpload.addEventListener('drop', e => {
+  e.preventDefault(); fileUpload.classList.remove('drag-over');
+  if (e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+});
+pitchDeck.addEventListener('change', e => { if (e.target.files[0]) handleFile(e.target.files[0]); });
+
+function handleFile(file) {
+  if (file.size > 10*1024*1024) { alert('File size exceeds 10MB.'); return; }
+  fileName.innerHTML = `<i class="fa-solid fa-file-circle-check" style="color:var(--teal-dark)"></i> ${file.name} <span style="color:var(--text-muted)">(${(file.size/1024/1024).toFixed(2)} MB)</span>`;
+  fileName.style.display = 'flex';
+  fileUpload.style.borderColor = 'var(--teal)';
+  fileUpload.style.background  = 'var(--teal-xlight)';
+}
+
+// Form submit
+const form        = document.getElementById('proposalForm');
+const formSuccess = document.getElementById('formSuccess');
+const submitBtn   = document.getElementById('submitBtn');
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  if (!form.checkValidity()) { form.reportValidity(); return; }
+  submitBtn.querySelector('.btn-text').style.display = 'none';
+  submitBtn.querySelector('.btn-loading').style.display = 'inline-flex';
+  submitBtn.disabled = true;
+  setTimeout(() => {
+    form.style.display       = 'none';
+    formSuccess.style.display = 'block';
+    formSuccess.style.animation = 'formSuccessIn .5s ease';
+  }, 1800);
+});
+
+// Input focus glow
+document.querySelectorAll('.input-wrap input, .input-wrap textarea, .input-wrap select').forEach(el => {
+  el.addEventListener('focus',  () => el.closest('.input-wrap').classList.add('focused'));
+  el.addEventListener('blur',   () => el.closest('.input-wrap').classList.remove('focused'));
+});
+</script>
+<style>
+  @keyframes formSuccessIn { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+  /* override social link colors for light contact page */
+  .side-social .social-link:hover { border-color:var(--teal)!important; color:var(--teal-dark)!important; background:var(--teal-xlight)!important }
+</style>
+</body>
+</html>

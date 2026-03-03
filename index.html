@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="ROCK6 Global Research and Development Group — Premier investment firm empowering startups and businesses across 15+ industries worldwide.">
+<meta name="keywords" content="ROCK6, investment group, startup funding, research and development, venture capital, global investment">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="ROCK6 Global Research & Development Group">
+<meta property="og:description" content="Empowering startups and businesses with strategic investment across 15+ industries globally.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo1.jpeg">
+<title>ROCK6 Global Research & Development Group | Home</title>
+<link rel="icon" href="logo1.jpeg" type="image/jpeg">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ── home-page-only extras ── */
+@keyframes ldPart{0%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(-22px) scale(0)}}
+@keyframes particleFloat{0%{transform:translateY(0) translateX(0);opacity:0}10%{opacity:.6}90%{opacity:.2}100%{transform:translateY(-280px) translateX(40px);opacity:0}}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ LOADER (2 sec) ══════════════ -->
+<div id="loader">
+  <div class="ld-grid"></div>
+  <div class="ld-glow-a"></div>
+  <div class="ld-glow-b"></div>
+
+  <div class="ld-road-wrap">
+    <!-- speed lines travel with the car -->
+    <div class="ld-lines">
+      <div class="sl"></div><div class="sl"></div>
+      <div class="sl"></div><div class="sl"></div><div class="sl"></div>
+    </div>
+
+    <!-- SVG Sports Car -->
+    <div class="ld-car">
+      <div class="ld-headbeam"></div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="360" height="133">
+        <!-- ground glow -->
+        <ellipse cx="210" cy="140" rx="190" ry="12" fill="rgba(0,201,167,0.12)"/>
+        <!-- main body -->
+        <path d="M28,108 Q46,92 78,90 Q112,62 168,50 Q205,44 244,46 Q296,48 336,70 Q362,82 374,100 Q378,112 374,120 L28,120 Z" fill="#1c1c1c" stroke="#00c9a7" stroke-width="1.6"/>
+        <!-- cabin/roof -->
+        <path d="M122,90 Q148,57 180,49 Q215,42 252,47 Q284,51 310,70 Q322,78 324,90 Z" fill="#111" stroke="#00c9a7" stroke-width="1.1"/>
+        <!-- windshield -->
+        <path d="M182,90 Q192,60 220,52 Q246,46 272,55 Q286,62 292,78 Q296,86 292,90 Z" fill="rgba(0,201,167,0.09)" stroke="rgba(0,201,167,0.38)" stroke-width="1"/>
+        <!-- rear window -->
+        <path d="M132,90 Q143,68 163,57 Q174,52 190,50 Q180,66 172,90 Z" fill="rgba(0,201,167,0.07)" stroke="rgba(0,201,167,0.25)" stroke-width="1"/>
+        <!-- door line -->
+        <line x1="226" y1="90" x2="220" y2="120" stroke="rgba(0,201,167,0.28)" stroke-width="1.2"/>
+        <!-- side stripe / trim -->
+        <path d="M78,96 Q155,91 268,93 Q316,94 344,99" stroke="rgba(0,201,167,0.38)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <!-- front bumper -->
+        <path d="M344,98 Q376,100 384,112 Q384,122 374,122 L344,120 Z" fill="#1e1e1e" stroke="#00c9a7" stroke-width="1.2"/>
+        <!-- headlights -->
+        <ellipse cx="368" cy="104" rx="11" ry="6.5" fill="rgba(255,255,200,0.95)"/>
+        <ellipse cx="368" cy="104" rx="7"  ry="4"   fill="rgba(255,255,230,1)"/>
+        <!-- tail lights -->
+        <rect x="28" y="96" width="18" height="13" rx="3" fill="#cc0000" opacity=".88"/>
+        <rect x="30" y="98" width="14" height="9"  rx="2" fill="#ff3333"/>
+        <!-- front wheel -->
+        <circle cx="308" cy="122" r="22" fill="#1a1a1a" stroke="#00c9a7" stroke-width="2"/>
+        <circle cx="308" cy="122" r="14" fill="#111" stroke="rgba(0,201,167,0.5)" stroke-width="1.5"/>
+        <circle cx="308" cy="122" r="5"  fill="#00c9a7"/>
+        <!-- rear wheel -->
+        <circle cx="106" cy="122" r="22" fill="#1a1a1a" stroke="#00c9a7" stroke-width="2"/>
+        <circle cx="106" cy="122" r="14" fill="#111" stroke="rgba(0,201,167,0.5)" stroke-width="1.5"/>
+        <circle cx="106" cy="122" r="5"  fill="#00c9a7"/>
+        <!-- ROCK6 branding on car -->
+        <text x="178" y="113" font-family="serif" font-weight="900" font-size="13" fill="#d4a017" opacity=".85" letter-spacing="1">ROCK6</text>
+      </svg>
+    </div>
+    <div class="ld-road"></div>
+  </div>
+
+  <!-- Logo reveal after car passes -->
+  <div class="ld-logo-wrap">
+    <!-- Real logo — place logo1.jpeg in same folder -->
+    <img src="/logo2.png" alt="ROCK6 Global" class="ld-logo-img"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <!-- SVG fallback logo -->
+    <svg style="display:none;width:160px;height:auto" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+      <rect width="200" height="80" rx="8" fill="#0d1f35"/>
+      <text x="16" y="48" font-family="Georgia,serif" font-weight="900" font-size="32" fill="#00c9a7" letter-spacing="2">ROCK6</text>
+      <text x="16" y="68" font-family="Arial,sans-serif" font-size="10" fill="#d4a017" letter-spacing="3">GLOBAL GROUP</text>
+    </svg>
+    <p class="ld-logo-sub">Research &amp; Development Group</p>
+  </div>
+
+  <div class="ld-bar-wrap">
+    <div class="ld-bar-track"><div class="ld-bar"></div></div>
+    <p class="ld-bar-lbl">Launching Experience...</p>
+  </div>
+</div>
+<!-- /loader -->
+
+
+<!-- ══════════════ NAV ══════════════ -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="/logo2.png" alt="ROCK6 Global"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span class="nav-logo-svg" style="display:none;align-items:center;gap:6px;font-family:'Cinzel',serif;font-weight:700;font-size:1rem;color:var(--teal-dark)">
+      <svg width="32" height="32" viewBox="0 0 40 40"><rect width="40" height="40" rx="6" fill="#00a98f"/><text x="5" y="28" font-family="serif" font-weight="900" font-size="18" fill="#fff">R6</text></svg>
+      ROCK6
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile">
+  <a href="index.html">Home</a>
+  <a href="industries.html">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="home">
+  <div class="hero-video-wrap">
+    <video autoplay muted loop playsinline class="hero-video"
+           poster="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1600&q=80">
+      <source src="/Hero_Section_video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-particles" id="heroParticles"></div>
+
+  <div class="container hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Strategic Investment Group
+    </div>
+    <h1 class="hero-title">
+      Driving <span class="gradient-text">Innovation</span><br>
+      Fueling <span class="gold-text">Growth</span>
+    </h1>
+    <p class="hero-subtitle">
+      ROCK6 Global Research &amp; Development Group empowers visionary startups and businesses with strategic capital, deep expertise, and a worldwide network to accelerate meaningful success.
+    </p>
+    <div class="hero-actions">
+      <a href="contact.html" class="btn btn-primary">
+        <i class="fa-solid fa-paper-plane"></i> Submit Proposal
+      </a>
+      <a href="industries.html" class="btn btn-outline-dark">
+        <i class="fa-solid fa-chart-line"></i> Explore Industries
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-num" data-target="150" data-suffix="+">0+</span>
+        <span class="stat-label">Companies Funded</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-num" data-target="15" data-suffix="+">0+</span>
+        <span class="stat-label">Industries</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-num" data-target="50" data-prefix="$" data-suffix="M+">$0</span>
+        <span class="stat-label">Capital Deployed</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-num" data-target="20" data-suffix="+">0+</span>
+        <span class="stat-label">Countries</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ══════════════ ABOUT SUMMARY ══════════════ -->
+<section class="section-about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-col reveal-left">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1560472355-536de3962603?w=700&q=80" alt="ROCK6 Global Investment">
+        </div>
+        <div class="img-badge float-anim">
+          <span class="badge-num" data-target="10" data-suffix="+">0+</span>
+          <span>Years of Excellence</span>
+        </div>
+        <div class="about-float-card float-anim-2">
+          <i class="fa-solid fa-trophy"></i>
+          <div>
+            <strong>Award-Winning</strong>
+            <span>Investment Group</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text-col reveal-right">
+        <p class="section-label">About Us</p>
+        <h2 class="section-title">Building the <span>Future</span> of Business</h2>
+        <p class="section-subtitle" style="max-width:100%;margin-bottom:20px">
+          ROCK6 Global is a premier investment firm dedicated to identifying, nurturing, and scaling breakthrough businesses. We bridge the gap between bold ideas and real-world impact.
+        </p>
+        <p style="color:var(--text-secondary);font-size:.95rem;line-height:1.82;margin-bottom:28px">
+          Our team of seasoned experts brings deep industry knowledge, global connections, and a passion for innovation. From seed-stage startups to established enterprises, we provide not just capital — but strategic partnership, mentorship, and resources to transform potential into performance.
+        </p>
+        <div class="about-features">
+          <div class="about-feat"><i class="fa-solid fa-check-circle"></i><span>Strategic Capital Investment</span></div>
+          <div class="about-feat"><i class="fa-solid fa-check-circle"></i><span>Expert Mentorship</span></div>
+          <div class="about-feat"><i class="fa-solid fa-check-circle"></i><span>Global Network Access</span></div>
+          <div class="about-feat"><i class="fa-solid fa-check-circle"></i><span>Research-Driven Approach</span></div>
+        </div>
+        <a href="about.html" class="btn btn-primary" style="margin-top:8px">
+          Learn More <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ INDUSTRIES OVERVIEW ══════════════ -->
+<section class="section-industries">
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:660px;margin:0 auto 52px">
+      <p class="section-label" style="justify-content:center">What We Invest In</p>
+      <h2 class="section-title">Industries We <span>Empower</span></h2>
+      <p class="section-subtitle" style="margin:0 auto;text-align:center">
+        We invest across a broad spectrum, driving innovation in sectors that shape the world.
+      </p>
+    </div>
+    <div class="ind-home-grid">
+      <div class="ind-home-card reveal d1">
+        <div class="ind-home-img"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=900&q=80&auto=format&fit=crop" alt="Automobile"></div>
+        <div class="ind-icon"><i class="fa-solid fa-car-side"></i></div>
+        <h3>Automobile Industry</h3>
+        <p>Electric vehicles, autonomous driving, smart manufacturing and next‑gen mobility solutions.</p>
+      </div>
+      <div class="ind-home-card reveal d2">
+        <div class="ind-home-img"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&q=80&auto=format&fit=crop" alt="Healthcare"></div>
+        <div class="ind-icon"><i class="fa-solid fa-heartbeat"></i></div>
+        <h3>Healthcare</h3>
+        <p>MedTech, biotech, digital health and pharmaceutical breakthroughs.</p>
+      </div>
+      <div class="ind-home-card reveal d3">
+        <div class="ind-home-img"><img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=900&q=80&auto=format&fit=crop" alt="Clean Energy" style="object-position:center 38%"></div>
+        <div class="ind-icon"><i class="fa-solid fa-solar-panel"></i></div>
+        <h3>Clean Energy</h3>
+        <p>Renewable energy, sustainability technologies and green infrastructure.</p>
+      </div>
+      <div class="ind-home-card reveal d4">
+        <div class="ind-home-img"><img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900&q=80&auto=format&fit=crop" alt="FinTech"></div>
+        <div class="ind-icon"><i class="fa-solid fa-building-columns"></i></div>
+        <h3>FinTech</h3>
+        <p>Digital banking, payments, blockchain and financial inclusion platforms.</p>
+      </div>
+      <div class="ind-home-card reveal d5">
+        <div class="ind-home-img"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&q=80&auto=format&fit=crop" alt="Logistics"></div>
+        <div class="ind-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Logistics</h3>
+        <p>Supply chain, e-commerce fulfillment and smart distribution solutions.</p>
+      </div>
+      <div class="ind-home-card reveal d6">
+        <div class="ind-home-img"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=900&q=80&auto=format&fit=crop" alt="AgriTech"></div>
+        <div class="ind-icon"><i class="fa-solid fa-seedling"></i></div>
+        <h3>AgriTech</h3>
+        <p>Smart farming, food security and agricultural innovation at scale.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:44px" class="reveal">
+      <a href="industries.html" class="btn btn-secondary">View All 15+ Industries <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ WHY CHOOSE US ══════════════ -->
+<section class="section-why">
+  <div class="container">
+    <div class="why-grid">
+      <div class="reveal-left">
+        <p class="section-label">Why ROCK6 Global</p>
+        <h2 class="section-title">The <span>Smart</span> Investment Partner</h2>
+        <p class="section-subtitle" style="max-width:100%;margin-bottom:36px">
+          We don't just write checks — we build long-term partnerships. Our holistic approach ensures your business has everything it needs to lead.
+        </p>
+        <div class="why-features">
+          <div class="why-feat reveal d1">
+            <div class="why-icon"><i class="fa-solid fa-handshake"></i></div>
+            <div>
+              <h4>Strategic Partnerships</h4>
+              <p>Deep relationships with industry leaders, regulators and market makers globally.</p>
+            </div>
+          </div>
+          <div class="why-feat reveal d2">
+            <div class="why-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <div>
+              <h4>Research-Backed Decisions</h4>
+              <p>Every investment backed by rigorous market research, data analysis and due diligence.</p>
+            </div>
+          </div>
+          <div class="why-feat reveal d3">
+            <div class="why-icon"><i class="fa-solid fa-rocket"></i></div>
+            <div>
+              <h4>Accelerated Growth</h4>
+              <p>Proven frameworks and resources to scale your business faster and sustainably.</p>
+            </div>
+          </div>
+          <div class="why-feat reveal d4">
+            <div class="why-icon"><i class="fa-solid fa-globe"></i></div>
+            <div>
+              <h4>Global Reach</h4>
+              <p>Access to international markets, investors and opportunities across 20+ countries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-visual reveal-right">
+        <div class="why-img-main">
+          <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=700&q=80" alt="Investment Strategy">
+        </div>
+        <div class="why-float why-float-1 float-anim">
+          <div class="why-float-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div>
+            <strong>340%</strong>
+            <small>Avg Portfolio Growth</small>
+          </div>
+        </div>
+        <div class="why-float why-float-2 float-anim-2">
+          <div class="why-float-icon" style="background:var(--gold-pale);color:var(--gold)"><i class="fa-solid fa-star"></i></div>
+          <div>
+            <strong>4.9/5</strong>
+            <small>Partner Satisfaction</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ NUMBERS ══════════════ -->
+<section class="section-numbers">
+  <div class="container">
+    <div class="numbers-grid">
+      <div class="number-item reveal">
+        <span class="number-val gradient-text" data-target="150" data-suffix="+">0</span>
+        <span class="number-label">Businesses Funded</span>
+      </div>
+      <div class="number-item reveal d2">
+        <span class="number-val gradient-text" data-target="15" data-suffix="+">0</span>
+        <span class="number-label">Industries</span>
+      </div>
+      <div class="number-item reveal d3">
+        <span class="number-val gold-text"      data-target="50" data-prefix="$" data-suffix="M+">$0</span>
+        <span class="number-label">Capital Deployed</span>
+      </div>
+      <div class="number-item reveal d4">
+        <span class="number-val gradient-text" data-target="20" data-suffix="+">0</span>
+        <span class="number-label">Countries Reached</span>
+      </div>
+      <div class="number-item reveal d5">
+        <span class="number-val gradient-text" data-target="98" data-suffix="%">0</span>
+        <span class="number-label">Success Rate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ TESTIMONIALS ══════════════ -->
+<section class="section-testimonials">
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:660px;margin:0 auto 52px">
+      <p class="section-label" style="justify-content:center">Success Stories</p>
+      <h2 class="section-title">What Our <span>Partners</span> Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card tilt-card reveal d1">
+        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+        <p>"ROCK6 Global transformed our vision into reality. Their investment and mentorship took our startup from concept to market leader in just 18 months."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James Carter">
+          <div><strong>James Carter</strong><span>CEO, TechNova Solutions</span></div>
+        </div>
+      </div>
+      <div class="testi-card tilt-card reveal d2">
+        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+        <p>"The team at ROCK6 goes beyond capital. Their network and guidance helped us navigate complex markets and achieve 300% growth in year one."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Aisha Patel">
+          <div><strong>Aisha Patel</strong><span>Founder, GreenPath Energy</span></div>
+        </div>
+      </div>
+      <div class="testi-card tilt-card reveal d3">
+        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+        <p>"From our first meeting, ROCK6 understood our industry deeply. Their strategic insight has been invaluable to our expansion across 5 continents."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Marcus Osei">
+          <div><strong>Marcus Osei</strong><span>MD, GlobalTrade Logistics</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ CTA ══════════════ -->
+<section class="section-cta bg-cta">
+  <div class="container">
+    <div class="cta-inner reveal proposal-bg">
+      <p class="section-label" style="justify-content:center">Ready to Begin?</p>
+      <h2 class="section-title">Your <span>Next Chapter</span> Starts Here</h2>
+      <p class="section-subtitle" style="text-align:center;margin:0 auto 36px">
+        Submit your business proposal today and connect with ROCK6 Global's team of investment experts.
+      </p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i> Contact Us</a>
+        <a href="about.html"   class="btn btn-secondary">Learn About Us</a>
++      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo1.jpeg" alt="ROCK6 Global"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span style="display:none;font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:#00c9a7;letter-spacing:1px;margin-bottom:14px">ROCK6 GLOBAL</span>
+        <p>ROCK6 Global Research and Development Group — empowering startups and businesses with strategic investment, expert guidance, and global connections.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industries.html">Technology &amp; AI</a></li>
+          <li><a href="industries.html">Healthcare</a></li>
+          <li><a href="industries.html">FinTech</a></li>
+          <li><a href="industries.html">Clean Energy</a></li>
+          <li><a href="industries.html">View All →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="fci"><i class="fa-solid fa-envelope"></i><a href="mailto:invest@rock6global.com">invest@rock6global.com</a></div>
+        <div class="fci"><i class="fa-solid fa-phone"></i><a href="tel:+1234567890">+1 (234) 567-890</a></div>
+        <div class="fci"><i class="fa-solid fa-location-dot"></i><span>Global Headquarters, Business District</span></div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>&copy; 2025 ROCK6 Global Research &amp; Development Group. All rights reserved.</p>
+      <p>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        &nbsp;&middot;&nbsp;
+        <a href="privacy.html">Privacy Policy</a>
+      </p>
+    </div>
+  </div>
+</footer>
+  
+  <!-- Scroll to top button -->
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <script src="main.js"></script>
+<script>
+// Hero particle system
+(function(){
+  const c = document.getElementById('heroParticles');
+  if(!c) return;
+  for(let i=0;i<40;i++){
+    const p = document.createElement('div');
+    const s = Math.random()*2.5+1;
+    p.style.cssText = `position:absolute;width:${s}px;height:${s}px;border-radius:50%;
+      background:rgba(0,169,143,${Math.random()*.35+.08});
+      left:${Math.random()*100}%;top:${Math.random()*100}%;
+      animation:particleFloat ${Math.random()*18+12}s linear infinite;
+      animation-delay:${Math.random()*12}s`;
+    c.appendChild(p);
+  }
+})();
+</script>
+</body>
+</html>

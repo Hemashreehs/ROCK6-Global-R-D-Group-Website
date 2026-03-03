@@ -1,0 +1,377 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="ROCK6 Global invests across 15+ industries â€” Technology, Healthcare, FinTech, Clean Energy, Logistics, AgriTech and more.">
+<meta name="keywords" content="ROCK6 industries, investment sectors, startup investment, venture capital">
+<meta name="robots" content="index,follow">
+<title>Industries | ROCK6 Global Research & Development Group</title>
+<link rel="icon" href="logo1.jpeg" type="image/jpeg">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo1.jpeg" alt="ROCK6 Global"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span class="nav-logo-svg" style="display:none;align-items:center;gap:6px;font-family:'Cinzel',serif;font-weight:700;font-size:1rem;color:var(--teal-dark)">
+      <svg width="32" height="32" viewBox="0 0 40 40"><rect width="40" height="40" rx="6" fill="#00a98f"/><text x="5" y="28" font-family="serif" font-weight="900" font-size="18" fill="#fff">R6</text></svg>
+      ROCK6
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="industries.html" class="active">Industries</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile">
+  <a href="index.html">Home</a>
+  <a href="industries.html">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero bg-industries">
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Industries</span></div>
+    <p class="section-label">Investment Portfolio</p>
+    <h1 class="section-title">Industries We <span>Invest In</span></h1>
+    <p class="section-subtitle">
+      ROCK6 Global partners with visionary founders across 15+ diverse industries, bringing capital, expertise, and a global network to fuel transformative growth.
+    </p>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<section class="filter-section">
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All Industries</button>
+      <button class="filter-btn" data-filter="tech">Technology</button>
+      <button class="filter-btn" data-filter="health">Healthcare</button>
+      <button class="filter-btn" data-filter="finance">Finance</button>
+      <button class="filter-btn" data-filter="energy">Energy</button>
+      <button class="filter-btn" data-filter="other">Other Sectors</button>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES GRID -->
+<section class="industries-section">
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="ind-grid" id="indGrid">
+
+      <div class="ind-card reveal d1" data-cat="tech">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" alt="Technology & AI">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Technology</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>Technology &amp; Artificial Intelligence</h3>
+          <p>Software development, AI/ML platforms, cloud infrastructure, cybersecurity and next-gen computing transforming how the world operates.</p>
+          <div class="ind-tags"><span>AI/ML</span><span>Cloud</span><span>Cybersecurity</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d2" data-cat="health">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Healthcare">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Healthcare</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-heartbeat"></i></div>
+          <h3>Healthcare &amp; Medical Technology</h3>
+          <p>MedTech devices, biotechnology, pharmaceuticals, telemedicine and digital health platforms improving global health outcomes.</p>
+          <div class="ind-tags"><span>MedTech</span><span>BioTech</span><span>Digital Health</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d3" data-cat="finance">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=80" alt="FinTech">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Finance</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-building-columns"></i></div>
+          <h3>Financial Technology (FinTech)</h3>
+          <p>Digital banking, payment processing, blockchain, DeFi, insurtech and financial inclusion platforms reshaping the global economy.</p>
+          <div class="ind-tags"><span>Blockchain</span><span>Payments</span><span>DeFi</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d1" data-cat="energy">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=80" alt="Clean Energy">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Energy</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-solar-panel"></i></div>
+          <h3>Clean Energy &amp; Sustainability</h3>
+          <p>Solar, wind, hydrogen, battery technology, carbon capture and sustainable infrastructure building a greener future for the planet.</p>
+          <div class="ind-tags"><span>Solar</span><span>Wind</span><span>Green Tech</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d2" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80" alt="Logistics">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Logistics</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Logistics &amp; Supply Chain</h3>
+          <p>E-commerce fulfillment, last-mile delivery, supply chain digitization, fleet management and intelligent warehousing solutions.</p>
+          <div class="ind-tags"><span>E-commerce</span><span>Delivery</span><span>Warehousing</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d3" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80" alt="AgriTech">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">AgriTech</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-seedling"></i></div>
+          <h3>Agricultural Technology</h3>
+          <p>Smart farming, precision agriculture, food supply chain tech, vertical farming and innovations ensuring global food security.</p>
+          <div class="ind-tags"><span>Smart Farming</span><span>Food Tech</span><span>Vertical Farm</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d1" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&q=80" alt="Real Estate">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Real Estate</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-building"></i></div>
+          <h3>Real Estate &amp; PropTech</h3>
+          <p>Commercial development, PropTech platforms, smart buildings, affordable housing solutions and digital property management.</p>
+          <div class="ind-tags"><span>PropTech</span><span>Smart Buildings</span><span>Development</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d2" data-cat="automobile">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=900&q=80&auto=format&fit=crop" alt="Automobile Industry">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Automobile</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-car-side"></i></div>
+          <h3>Automobile Industry</h3>
+          <p>Electric vehicles, autonomous driving, smart manufacturing and next-gen mobility solutions transforming transportation.</p>
+          <div class="ind-tags"><span>EVs</span><span>Autonomous</span><span>Mobility</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d3" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="Education">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Education</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Education Technology (EdTech)</h3>
+          <p>Online learning platforms, skill development tools, corporate training and educational technology transforming knowledge access.</p>
+          <div class="ind-tags"><span>E-Learning</span><span>LMS</span><span>Skill Dev</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d1" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1555421689-d68471e189f2?w=600&q=80" alt="E-Commerce">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Retail</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <h3>E-Commerce &amp; Retail Tech</h3>
+          <p>Digital marketplaces, omnichannel retail, direct-to-consumer brands, retail automation and innovative customer experience platforms.</p>
+          <div class="ind-tags"><span>D2C</span><span>Marketplace</span><span>Retail AI</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal  <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d2" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&q=80" alt="Smart Cities">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Urban Tech</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-city"></i></div>
+          <h3>Smart Cities &amp; Urban Tech</h3>
+          <p>IoT infrastructure, urban mobility, intelligent transportation, smart grid solutions and technologies making cities more efficient.</p>
+          <div class="ind-tags"><span>IoT</span><span>Mobility</span><span>Smart Grid</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d3" data-cat="health">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Sports & Wellness">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Wellness</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h3>Sports, Fitness &amp; Wellness</h3>
+          <p>Sports technology, fitness platforms, wearable health devices, mental wellness apps and innovations supporting active lifestyles.</p>
+          <div class="ind-tags"><span>Wearables</span><span>FitTech</span><span>Mental Health</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d1" data-cat="tech">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&q=80" alt="Media & Entertainment">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Media</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-film"></i></div>
+          <h3>Media &amp; Entertainment Tech</h3>
+          <p>Streaming platforms, content creation tools, gaming, VR/AR experiences, creator economy infrastructure and digital media innovations.</p>
+          <div class="ind-tags"><span>Streaming</span><span>Gaming</span><span>VR/AR</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d2" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?w=600&q=80" alt="Tourism">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Travel</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-plane-departure"></i></div>
+          <h3>Travel &amp; Tourism Technology</h3>
+          <p>Travel tech platforms, hospitality innovation, AI-driven travel solutions, sustainable tourism and next-gen booking management.</p>
+          <div class="ind-tags"><span>Travel Tech</span><span>Hospitality</span><span>Sustainable</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ind-card reveal d3" data-cat="other">
+        <div class="ind-card-img">
+          <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&q=80" alt="Manufacturing">
+          <div class="ind-card-overlay"></div><div class="ind-card-tag">Manufacturing</div>
+        </div>
+        <div class="ind-card-body">
+          <div class="ind-card-icon"><i class="fa-solid fa-industry"></i></div>
+          <h3>Advanced Manufacturing</h3>
+          <p>Smart factories, 3D printing, advanced materials, Industry 4.0 transformation and next-generation production technologies.</p>
+          <div class="ind-tags"><span>Industry 4.0</span><span>3D Printing</span><span>Smart Factory</span></div>
+          <a href="contact.html" class="btn btn-secondary ind-btn">Submit Proposal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="ind-cta-section">
+  <div class="container">
+    <div class="ind-cta-box reveal">
+      <p class="section-label" style="justify-content:center">Don't See Your Industry?</p>
+      <h2 class="section-title" style="text-align:center">We're Always <span>Open</span> to New Opportunities</h2>
+      <p style="color:var(--text-secondary);text-align:center;max-width:540px;margin:0 auto 34px;line-height:1.75">
+        ROCK6 Global believes every great idea deserves a chance. Submit your proposal regardless of industry â€” our team evaluates every submission.
+      </p>
+      <div style="text-align:center">
+        <a href="contact.html" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i> Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo1.jpeg" alt="ROCK6 Global" onerror="this.style.display='none'">
+        <p>ROCK6 Global Research and Development Group â€” empowering startups and businesses with strategic investment and global connections.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Top Sectors</h4>
+        <ul>
+          <li><a href="#">Technology &amp; AI</a></li>
+          <li><a href="#">Healthcare</a></li>
+          <li><a href="#">FinTech</a></li>
+          <li><a href="#">Clean Energy</a></li>
+          <li><a href="#">Logistics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="fci"><i class="fa-solid fa-envelope"></i><a href="mailto:invest@rock6global.com">invest@rock6global.com</a></div>
+        <div class="fci"><i class="fa-solid fa-phone"></i><a href="tel:+1234567890">+1 (234) 567-890</a></div>
+        <div class="fci"><i class="fa-solid fa-location-dot"></i><span>Global Headquarters</span></div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>&copy; 2025 ROCK6 Global Research &amp; Development Group. All rights reserved.</p>
+      <p>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        &nbsp;&middot;&nbsp;
+        <a href="privacy.html">Privacy Policy</a>
+      </p>
+    </div>
+  </div>
+</footer>
+  <!-- Scroll to top button -->
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <script src="main.js"></script>
+<script>
+// Filter
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.ind-card').forEach(c => {
+      const show = f === 'all' || c.dataset.cat === f;
+      c.style.transition = 'opacity .3s,transform .3s';
+      if (show) { c.style.opacity='1'; c.style.transform=''; c.style.display=''; }
+      else { c.style.opacity='0'; c.style.transform='scale(.92)';
+        setTimeout(()=>{ if(btn.dataset.filter===f && c.dataset.cat!==f) c.style.display='none' },300); }
+    });
+  });
+});
+</script>
+</body>
+</html>
+
